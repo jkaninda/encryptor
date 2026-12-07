@@ -3,7 +3,7 @@ module github.com/jkaninda/encryptor
 go 1.25.0
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/ProtonMail/go-crypto v1.4.1
 	golang.org/x/crypto v0.55.0
 )
